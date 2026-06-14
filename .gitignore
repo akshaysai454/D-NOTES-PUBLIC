@@ -1,0 +1,15 @@
+# Next.js app
+d-notes-app/.next/
+d-notes-app/node_modules/
+d-notes-app/.env*
+d-notes-app/*.tsbuildinfo
+d-notes-app/next-env.d.ts
+d-notes-app/out/
+d-notes-app/build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
